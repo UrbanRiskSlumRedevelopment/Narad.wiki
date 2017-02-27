@@ -1,0 +1,13 @@
+- report organization (city/date)/identifying fields for each report
+- log in/username (placeholder screen for now)
+- log in screen -> questionnaire (different reports organized)-> questionnaire
+
+
+3/6
+- report organization/flow
+- images (display, link to display from form, only generate file when questionnaire has been completed)
+- finish linked question implementation
+- Excel to XML (KOBO Humanitarian toolbar - upload excel -> xml)
+- map (drawing/selecting areas)
+- swiping through pages with touch 
+
