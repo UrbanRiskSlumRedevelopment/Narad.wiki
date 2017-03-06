@@ -4,17 +4,17 @@
 
 
 3/6
-- report organization/flow
 - images (display, link to display from form, only generate file when questionnaire has been completed)
 - finish linked question implementation (list of questions)
-- Excel to XML (KOBO Humanitarian toolbar - upload excel -> xml)
-- map (drawing/selecting areas)
 - swiping through pages with touch 
-- check for extra question types
-- make question creation a function
 
 3/13
-
+- report organization/flow
+- Excel to XML (KOBO Humanitarian toolbar - upload excel -> xml), current XML in Excel
+- check for extra question types
+- make question creation a function
+- look into SQL, images to database/image encoding/compression, server interaction
+- username/password dummy screen
 
 3/20
 - styling 
@@ -23,6 +23,10 @@
 
 4/3
 - beta 
+- wireframe UI (Aditya)
+- multiple form options
+- autofill
+- (mayank) draft questionnaire, test DB/server connection
 
 4/10
 
@@ -31,3 +35,5 @@
 4/24
 
 
+
+- map (drawing/selecting areas)
