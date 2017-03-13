@@ -10,11 +10,13 @@
 
 3/13
 - report organization/flow
+- username/password dummy screen
+
+3/15
 - Excel to XML (KOBO Humanitarian toolbar - upload excel -> xml), current XML in Excel
 - check for extra question types
 - make question creation a function
 - look into SQL, images to database/image encoding/compression, server interaction
-- username/password dummy screen
 
 3/20
 - styling 
