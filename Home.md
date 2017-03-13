@@ -17,6 +17,8 @@
 - check for extra question types
 - make question creation a function
 - look into SQL, images to database/image encoding/compression, server interaction
+- Google forms (Exporting to SQL/XML)
+- Google account
 
 3/20
 - styling 
