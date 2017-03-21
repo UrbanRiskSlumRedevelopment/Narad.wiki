@@ -21,14 +21,15 @@
 - Google account
 
 3/20
+
+3/27
 - styling 
 - Excel to XML (KOBO Humanitarian toolbar - upload excel -> xml), current XML in Excel
 - look into SQL, images to database/image encoding/compression, server interaction
 - Google forms (Exporting to SQL/XML)
 - Google account
-- question color to red
-
-3/27
+- use app/testing/looking for bugs
+- answers to JSON
 
 4/3
 - beta 
