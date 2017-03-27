@@ -23,20 +23,25 @@
 3/20
 
 3/27
-- styling 
-- Excel to XML (KOBO Humanitarian toolbar - upload excel -> xml), current XML in Excel
-- look into SQL, images to database/image encoding/compression, server interaction
-- Google forms (Exporting to SQL/XML)
-- Google account
-- use app/testing/looking for bugs
-- answers to JSON
+~Google account~
 
 4/3
+- Excel to XML (KOBO Humanitarian toolbar - upload excel -> xml), current XML in Excel
+- look into SQL, images to database/image encoding/compression, server interaction
 - beta 
 - wireframe UI (Aditya)
 - multiple form options
 - autofill
 - (mayank) draft questionnaire, test DB/server connection
+- answers to JSON
+
+- use app/testing/looking for bugs
+- Google forms (Exporting to SQL/XML)
+- styling (buttons, page heading, navigation bar (align to bottom) - different from main scroll view, navigation bar is constant, go to top (scroll), etc)
+- link to mandatory questions not filled out, mandatory questions set to red
+- sum questions total default to 0
+- option to have no hint
+- log all functionalities and how things work
 
 4/10
 
