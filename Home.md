@@ -52,3 +52,9 @@
 
 
 - map (drawing/selecting areas)
+
+5/8
+- document all XML tags, format of file
+- log in  -> organization/questionnaires -> landing page (based on flow wiki page)
+- local storage have directories based on different questionnaires (questionnaire uid)
+- individual survey uid's, names
