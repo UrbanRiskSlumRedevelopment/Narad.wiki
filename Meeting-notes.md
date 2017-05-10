@@ -1,0 +1,9 @@
+* Append section no. (roman numerals)
+* Append question no. from tag
+* ~~Filter hint icon if qhint === “none” [have qhint as “”]~~
+* Hints for SC, MC, LC appear as i icons, hints for T, N appear in the textfield
+* Have extra questions appear in the order of question numbers.
+* All extra/follow up questions appear as normal questions, but have the following tags
+  * have follow-up q no. in the choice field of LC question, 
+  * tag follow-up q with display = “dependent” tag
+* ~~Sub/types for number questions : male / female etc. USE qtype “S”~~
