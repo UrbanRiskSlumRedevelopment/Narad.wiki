@@ -7,5 +7,8 @@
   * have follow-up q no. in the choice field of LC question, 
   * tag follow-up q with display = “dependent” tag
 * ~~Sub/types for number questions : male / female etc. USE qtype “S”~~
-* Add graphic layout - Aditya
 * Output json to have section numbers, question numbers; MC answer choices to show up as array of ccode's
+
+* Add graphic layout - Aditya
+* Photos, tags
+* Map & location
